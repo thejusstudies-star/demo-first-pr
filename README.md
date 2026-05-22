@@ -1,10 +1,10 @@
 # demo-first-pr
 
-A samll demo repository for learning how to open pull requests.
+A small demo repository for learning how to open pull requests.
 
 ## Getting started
 
-Clone the repo, make a change, and open a PR. Its that simple!
+Clone the repo, make a change, and open a PR. It's that simple!
 
 ## Contributing
 
